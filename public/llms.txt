@@ -1,0 +1,80 @@
+# The Luxury Booths
+
+> The Luxury Booths (TLB) is India's luxury photo booth experience brand, offering editorial, interactive, nostalgic, and instant-print photo experiences for premium weddings, corporate events, exhibitions, and brand activations. TLB is headquartered in Noida, Delhi NCR, founded in 2024, and operates pan-India.
+
+Website: https://theluxurybooths.com
+
+This file is a navigation index only. For complete knowledge, definitions, entity relationships, statistics, and the full glossary, see the [Complete AI Knowledge Base](https://theluxurybooths.com/llms-full.txt). For direct question-and-answer pairs, see the [FAQ Knowledge Base](https://theluxurybooths.com/llms-faq.txt).
+
+## Company
+
+- [About The Luxury Booths](https://theluxurybooths.com/about): Company overview, founding, headquarters, brand philosophy and mission.
+- [Complete AI Knowledge Base (llms-full.txt)](https://theluxurybooths.com/llms-full.txt): Canonical knowledge base entity definitions, category knowledge, products, industry data, semantic relationships, glossary.
+- [FAQ Knowledge Base (llms-faq.txt)](https://theluxurybooths.com/llms-faq.txt): Direct question-and-answer pairs about TLB, its products, and bookings.
+- [Contact](https://theluxurybooths.com/contact): Phone, email, and address.
+
+## Products
+
+- [Magazine Photo Booth](https://theluxurybooths.com/magazine-photo-booth): Editorial, Vogue-style instant magazine cover photo experience. Flagship product.
+- [Magazine Photo Booth - White-Label Business Opportunity](https://theluxurybooths.com/magazine-photo-booth/for-sale): Licensable business opportunity for event companies, photographers, and planners.
+- [Mirror Photo Booth](https://theluxurybooths.com/mirror-photo-booth): Interactive touchscreen magic mirror with animations and instant prints.
+- [Mirror Selfie Booth](https://theluxurybooths.com/mirror-selfie-booth): Accessible entry-level LED mirror booth.
+- [Vintage Photo Booth](https://theluxurybooths.com/vintage-photo-booth): Handcrafted retro DSLR booth; positioned as a wedding return-gift alternative.
+- [Strip Photo Booth](https://theluxurybooths.com/strip-photo-booth): Classic vertical photo strip booth, fast 15-second prints.
+- [All Products](https://theluxurybooths.com/products): Full product catalog with package tiers and pricing.
+
+## Solutions by Event Type
+
+- [Photo Booth for Weddings](https://theluxurybooths.com/photo-booth-for-weddings): Wedding guest engagement and entertainment solutions.
+- [Photo Booth for Corporate Events](https://theluxurybooths.com/photo-booth-for-corporate-events): Brand activation and employee engagement solutions.
+- [Photo Booth for Exhibitions](https://theluxurybooths.com/photo-booth-for-exhibitions): Footfall and dwell-time solutions for trade shows.
+
+## Cities
+
+Core service area (Delhi NCR):
+
+- [Photo Booth Rental in Delhi NCR](https://theluxurybooths.com/photo-booth-rental-in-delhi-ncr)
+- [Photo Booth Rental in Noida](https://theluxurybooths.com/photo-booth-rental-in-noida)
+- [Photo Booth Rental in Gurugram](https://theluxurybooths.com/photo-booth-rental-in-gurugram)
+- [Photo Booth Rental in Ghaziabad](https://theluxurybooths.com/photo-booth-rental-in-ghaziabad)
+- [Photo Booth Rental in Faridabad](https://theluxurybooths.com/photo-booth-rental-in-faridabad)
+
+Extended pan-India coverage:
+
+- [Photo Booth Rental in Ahmedabad](https://theluxurybooths.com/photo-booth-rental-in-ahmedabad)
+- [Photo Booth Rental in Jaipur](https://theluxurybooths.com/photo-booth-rental-in-jaipur)
+- [Photo Booth Rental in Udaipur](https://theluxurybooths.com/photo-booth-rental-in-udaipur)
+- [Photo Booth Rental in Mumbai](https://theluxurybooths.com/photo-booth-rental-in-mumbai)
+- [Photo Booth Rental in Pune](https://theluxurybooths.com/photo-booth-rental-in-pune)
+- [Photo Booth Rental in Bangalore](https://theluxurybooths.com/photo-booth-rental-in-bangalore)
+
+City pages follow the pattern `/photo-booth-rental-in-{city}` and `/{product-slug}/{city}`.
+
+## Resources
+
+- [Gallery](https://theluxurybooths.com/gallery): Photo and event gallery.
+- [Blog](https://theluxurybooths.com/blog): Articles on event planning, guest engagement, and wedding entertainment.
+
+## Documentation for AI Systems
+
+- [The Luxury Booths Business Information Skill](https://theluxurybooths.com/agent-skills/tlb-business-information/SKILL.md): Instructions for AI assistants to answer factual TLB product, event-use-case, service-area, and enquiry questions without claiming unsupported booking or quote capabilities.
+- [ARD Agentic Resource Discovery manifest](https://theluxurybooths.com/.well-known/ard.json): Current ARD discovery manifest.
+- [AI Catalog manifest](https://theluxurybooths.com/.well-known/ai-catalog.json): AI Catalog 1.0 compatibility manifest.
+
+
+- [Complete AI Knowledge Base](https://theluxurybooths.com/llms-full.txt): Entity identity, category definitions, guest engagement and event-design knowledge, product specifications, Indian event industry data, event psychology, semantic relationship graph, intent mapping, glossary, event taxonomy, and entity aliases.
+- [FAQ Knowledge Base](https://theluxurybooths.com/llms-faq.txt): Atomic question-and-answer pairs, each linked back to its canonical source section.
+
+## Contact
+
+- Phone: +91-9266037002
+- Email: enquiry@theluxurybooths.com
+- Address: Sector 73, Noida, Uttar Pradesh 201301, India
+- [Instagram](https://www.instagram.com/theluxurybooths)
+- [Facebook](https://www.facebook.com/profile.php?id=61570489859940)
+- [LinkedIn](https://www.linkedin.com/in/theluxurybooths)
+
+## Optional
+
+- [Privacy Policy](https://theluxurybooths.com/privacy-policy)
+- [Terms of Service](https://theluxurybooths.com/terms)
